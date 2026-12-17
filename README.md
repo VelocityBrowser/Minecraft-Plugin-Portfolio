@@ -10,6 +10,18 @@ A selection of three Java plugin projects developed and iterated for Minecraft s
 | **Convergence Cosmetics** | A configurable wardrobe with model previews, equipment fitting and player-specific state | [Source & overview](projects/cosmetics/) |
 | **Convergence Stats** | Vault-backed player statistics, incremental leaderboards and an experimental keyboard dashboard | [Source & overview](projects/player-stats/) |
 
+## Gameplay videos
+
+Actual in-game recordings from Convergence SMP:
+
+| Demonstration | Video | Duration |
+| --- | --- | --- |
+| Convergence Cosmetics | [View or download MP4](demos/cosmetics-demo.mp4) | 0:29 |
+| Convergence Stats | [View or download MP4](demos/stats-demo.mp4) | 0:22 |
+| Convergence Pets (bonus showcase) | [View or download MP4](demos/pets-demo.mp4) | 0:50 |
+
+Open the [video showcase](demos/README.md) to see all recordings. If GitHub does not provide inline playback, select **View raw** or download the MP4. The Pets video is a bonus demonstration; its source is not included in this repository.
+
 ## Technical areas
 
 - Java, Maven, Paper/Bukkit event handling and scheduled tasks
