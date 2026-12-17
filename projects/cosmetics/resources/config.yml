@@ -1,0 +1,73 @@
+# ConvergenceCosmetics 0.1.16 — Nexo catalogue
+# Install Nexo and make sure its generated pack is applied by Java clients.
+# Entries below are examples. Replace nexo-id with real Nexo IDs, then set enabled: true.
+# Add as many entries as you want: the wardrobe creates pages automatically.
+# Change config, then /ccosmetics reload (OP / convergence.cosmetics.admin).
+camera:
+  # Mouse pointer speed. Lower for slower cursor movement; higher for faster.
+  pointer-speed: 0.055
+# All layout coordinates and visual sizes scale together; cursor hitboxes stay aligned.
+layout:
+  zoom: 1.24 # base wardrobe zoom (0.8–1.4); rendered 10% larger, capped at 1.45
+  character-scale: 0.50 # relative to layout zoom (0.30–0.57)
+  character-x: 1.37 # horizontal position in the preview panel
+  character-y: -0.70 # foot height in the preview panel
+# Slots: HEAD, CHEST, LEGS, FEET. Legacy BACK is an alias for CHEST.
+# For the eight original Lanshan cosmetics, transform: NONE enables model-specific fitting.
+# Their offsets are added to the fitted anchor. Other items retain legacy eye-relative offsets.
+cosmetics:
+  royal_crown:
+    enabled: false
+    nexo-id: your_crown_id
+    name: Royal Crown
+    slot: HEAD
+    permission: ''
+    # HEAD uses the Nexo item's Blockbench head display transform.
+    # Mounted HEAD rendering uses scale, offset and yaw; raise offset.y for helmet clearance.
+    transform: HEAD
+    scale: 1.0
+    offset:
+      x: 0.0 # right (+) / left (-), relative to player
+      y: 0.0 # up (+) / down (-), relative to eye height
+      z: 0.0 # forwards (+) / backwards (-)
+    yaw: 0.0
+  frost_wings:
+    enabled: false
+    nexo-id: your_wings_id
+    name: Frost Wings
+    slot: CHEST
+    permission: ''
+    # NONE uses the original item model; FIXED is an alternative.
+    transform: NONE
+    scale: 1.0
+    offset:
+      x: 0.0
+      y: -0.45
+      z: -0.24
+    yaw: 0.0
+  royal_leggings:
+    enabled: false
+    nexo-id: your_leggings_id
+    name: Royal Leggings
+    slot: LEGS
+    permission: ''
+    transform: NONE
+    scale: 1.0
+    offset:
+      x: 0.0
+      y: -1.0
+      z: 0.0
+    yaw: 0.0
+  royal_boots:
+    enabled: false
+    nexo-id: your_boots_id
+    name: Royal Boots
+    slot: FEET
+    permission: ''
+    transform: NONE
+    scale: 1.0
+    offset:
+      x: 0.0
+      y: -1.48
+      z: 0.0
+    yaw: 0.0

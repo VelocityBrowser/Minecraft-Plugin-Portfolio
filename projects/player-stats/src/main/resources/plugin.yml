@@ -1,0 +1,22 @@
+name: ConvergenceStats
+version: 1.1.5
+main: org.convergence.stats.ConvergenceStats
+api-version: '26.3'
+depend: [Vault]
+softdepend: [Essentials, Geyser-Spigot, floodgate]
+author: Convergence
+description: Convergence player statistics and economy dashboard
+commands:
+  cstats:
+    description: Open the Convergence dashboard
+    aliases: [stats, profile, dashboard, mystats]
+    usage: /cstats [top]
+    permission: convergence.stats.use
+  ctop:
+    description: Open the Convergence leaderboards
+    aliases: [leaderboards, rankings]
+    permission: convergence.stats.use
+permissions:
+  convergence.stats.use:
+    description: Open personal statistics and leaderboards
+    default: true

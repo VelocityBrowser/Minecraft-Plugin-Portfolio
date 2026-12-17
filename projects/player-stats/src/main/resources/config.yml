@@ -1,0 +1,21 @@
+# Use normal inventory items for Java and Geyser compatibility.
+# Offline player scans are incremental; keep this low on large servers.
+leaderboards:
+  refresh-seconds: 300
+  players-per-tick: 2
+  include-offline: true
+  excluded-names: []
+# Live personal stats refresh when the player clicks Refresh.
+# No sidebar, hotbar item or economy changes are made.
+
+# Java clients need the matching 26.3 resource pack.
+appearance:
+  custom-icons: true
+  custom-background: true
+  bedrock-forms: true
+  bedrock-custom-images: true
+  # Standard inventory fallback is automatic if form delivery fails.
+  # Custom background requires the matching Bedrock pack. Disable if another UI pack conflicts.
+  bedrock-custom-background: true
+  # Requests a flat avatar from MCHeads using the player UUID; false uses a local icon.
+  bedrock-player-head: false

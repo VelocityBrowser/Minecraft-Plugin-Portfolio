@@ -1,0 +1,15 @@
+name: ConvergenceMenu
+version: '0.2.6-beta'
+main: org.convergence.menu.ConvergenceMenu
+api-version: '26.3'
+description: Java cinematic menu and Bedrock native forms for Convergence SMP
+softdepend: [Geyser-Spigot, floodgate]
+commands:
+  cmenu:
+    description: Open or configure the cinematic menu
+    aliases: [convergencemenu]
+permissions:
+  convergencemenu.use:
+    default: true
+  convergencemenu.admin:
+    default: op

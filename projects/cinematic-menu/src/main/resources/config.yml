@@ -1,0 +1,49 @@
+# Set the camera in game with /cmenu setcamera.
+# Automatic menu opens when the client has loaded the world.
+open-on-join: false
+join-delay-ticks: 1
+sounds: true
+tagline: 'A world where the forgotten return.'
+camera:
+  world: ''
+  x: 0.0
+  y: 100.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+layout:
+  # Offset is measured from the centre of the entire menu, in blocks.
+  distance: 2.6
+  horizontal: -0.78
+  vertical: 0.0
+  scale: 0.44
+# Commands run as the player, after returning to their original position.
+# Menu-only special actions: store and discord = example URLs; link:https://... = custom HTTPS link.
+# Empty command = return to survival (original mode and location).
+entries:
+  - title: 'PLAY SURVIVAL'
+    subtitle: 'Begin your adventure'
+    command: ''
+  - title: 'SERVER GUIDE'
+    subtitle: 'Discover the world'
+    command: 'rules'
+  - title: 'SERVER STORE'
+    subtitle: 'Ranks & cosmetics'
+    command: 'store'
+  - title: 'DISCORD'
+    subtitle: 'Join the community'
+    command: 'discord'
+
+# HD mode uses the v0.1.8 pack. Set false to use the old single-glyph art.
+graphics:
+  # Required server pack is always used; legacy text/HUD options are ignored.
+  server-pack-mode: true
+  hd: true
+  uhd: true
+  scale-multiplier: 1.30
+
+# Bedrock uses Geyser/Floodgate native forms, not Java text displays.
+bedrock:
+  enabled: true
+  # Enable only after installing the optional Bedrock .mcpack in Geyser.
+  custom-logo: false

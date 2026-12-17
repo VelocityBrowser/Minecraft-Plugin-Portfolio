@@ -1,0 +1,16 @@
+name: ConvergenceCosmetics
+version: 0.1.16-beta
+main: org.convergence.cosmetics.ConvergenceCosmetics
+api-version: '26.3'
+softdepend: [Nexo, Geyser-Spigot, floodgate]
+commands:
+  cosmetics:
+    aliases: [ccosmetics]
+    description: Open the Convergence wardrobe
+    usage: /cosmetics [clear|reload|self [on|off|status]]
+    permission: convergence.cosmetics.use
+permissions:
+  convergence.cosmetics.use:
+    default: true
+  convergence.cosmetics.admin:
+    default: op
